@@ -1,0 +1,48 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.build/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+.env/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.ipynb_aml_checkpoint
+
+# Experiment artifacts
+lightning_logs/
+wandb/
+logs/
+
+# Model checkpoints and weights
+ckpts/
+*.ckpt
+*.pth
+*.pt
+*.onnx
+
+# Generated inference outputs
+*.pkl
+*.npz
+
+# Local data dumps
+cache/
+*.log
+*.tmp
+data/
+
+# OS-specific
+.DS_Store
+Thumbs.db
